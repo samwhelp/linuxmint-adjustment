@@ -1,0 +1,5 @@
+https://mirrors.kernel.org/linuxmint/stable/27/sha256sum.txt
+https://mirrors.kernel.org/linuxmint/stable/27/sha256sum.txt.gpg
+https://mirrors.kernel.org/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso
+https://mirrors.kernel.org/linuxmint/stable/27/linuxmint-27-mate-64bit.iso
+https://mirrors.kernel.org/linuxmint/stable/27/linuxmint-27-xfce-64bit.iso
