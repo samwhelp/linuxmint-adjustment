@@ -7,9 +7,9 @@ exec tail -n +3 $0
 
 
 
-menuentry "Linux Mint 22.3 Adrien / Cinnamon" --class LinuxMint {
+menuentry "Linux Mint 27 Adrien / Cinnamon" --class LinuxMint {
 	set gfxpayload=keep
-	set iso_file="/opt/iso/linuxmint/22.3/linuxmint-22.3-cinnamon-64bit.iso"
+	set iso_file="/opt/iso/linuxmint/27/linuxmint-27-cinnamon-64bit.iso"
 	search --set=iso_partition --no-floppy --file $iso_file
 	probe --set=iso_partition_uuid --fs-uuid $iso_partition
 	set img_dev="/dev/disk/by-uuid/$iso_partition_uuid"
@@ -25,9 +25,9 @@ menuentry "Linux Mint 22.3 Adrien / Cinnamon" --class LinuxMint {
 
 
 
-menuentry "Linux Mint 22.3 Adrien / Mate" --class LinuxMint {
+menuentry "Linux Mint 27 Adrien / Mate" --class LinuxMint {
 	set gfxpayload=keep
-	set iso_file="/opt/iso/linuxmint/22.3/linuxmint-22.3-mate-64bit.iso"
+	set iso_file="/opt/iso/linuxmint/27/linuxmint-27-mate-64bit.iso"
 	search --set=iso_partition --no-floppy --file $iso_file
 	probe --set=iso_partition_uuid --fs-uuid $iso_partition
 	set img_dev="/dev/disk/by-uuid/$iso_partition_uuid"
@@ -43,9 +43,9 @@ menuentry "Linux Mint 22.3 Adrien / Mate" --class LinuxMint {
 
 
 
-menuentry "Linux Mint 22.3 Adrien / Xfce" --class LinuxMint {
+menuentry "Linux Mint 27 Adrien / Xfce" --class LinuxMint {
 	set gfxpayload=keep
-	set iso_file="/opt/iso/linuxmint/22.3/linuxmint-22.3-xfce-64bit.iso"
+	set iso_file="/opt/iso/linuxmint/27/linuxmint-27-xfce-64bit.iso"
 	search --set=iso_partition --no-floppy --file $iso_file
 	probe --set=iso_partition_uuid --fs-uuid $iso_partition
 	set img_dev="/dev/disk/by-uuid/$iso_partition_uuid"
